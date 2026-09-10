@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /redesign/
-Disallow: /archive/
-Disallow: /Brand/
+
 Sitemap: https://cdmx.be/sitemap.xml
