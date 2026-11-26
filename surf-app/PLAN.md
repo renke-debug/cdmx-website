@@ -40,6 +40,15 @@ Per spot vastleggen: oriëntatie van de kust (± NNW-gericht), welke windrichtin
 | **Getijden** (Meetnet / MDK getijtabellen) | hoog- en laagwater | getij is cruciaal aan onze kust | te verifiëren |
 | **WhatsApp-groep** (export .txt) | expertvoorspellingen, vooral NL | labels + benchmark | export via pc |
 | **Eigen logboek** (nieuw) | wie, waar, wanneer, rating 1–5, board | de belangrijkste dataset | te bouwen |
+| **Webcams** (strand) | snapshots elke 15–30 min → AI-score, aantal surfers, clean/choppy; later timestack voor golfperiode | *stranddata*: wat er echt aan de kant breekt, automatische rating | lijst cams + rechten te bevestigen |
+
+### Webcams als stranddata
+
+- **Surfers tellen** in het water is de beste automatische maatstaf ("als er gesurft wordt, liep er iets").
+- **AI-beoordeling per beeld:** flat / klein / surfbaar / goed + clean of choppy.
+- **Koppelen** aan de boei en de forecast van hetzelfde uur → kalibratie per spot (boei offshore ≠ strand).
+- **Timestack** (fase 2, enkel bij een vaste camera): golfperiode en sets meten uit video.
+- **Valkuilen:** rechten bij het tonen in de app, mist/regen/donker filteren, verschuivende camera's.
 
 ---
 
