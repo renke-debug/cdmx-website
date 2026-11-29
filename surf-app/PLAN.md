@@ -62,6 +62,13 @@ Per spot vastleggen: oriëntatie van de kust (± NNW-gericht), welke windrichtin
 3. Die voorspellingen naast de **gemeten** boeidata van die dag leggen → hoe vaak klopte het voor België?
 4. Patronen eruit halen: welke combinaties (bv. *ONO-wind bouwt swell op → draait naar O/ZO = clean*) leveren voor België een go op?
 
+**Eerste analyse van de export (29/11/2026):**
+- ±22.800 berichten (2020–2026), waarvan ±1.145 forecasts van surfweer.nl.
+- ±2.700 zinnen die over België gaan (BE, Oostende, Knokke …), ±700 met een go-signaal → veel meer BE-data dan verwacht.
+- **Bonus:** ±20.000 berichten van de groep zelf zijn een *gratis historisch logboek* ("twas nice", "flat", "clean as hell"). Staketsel wordt ±365 keer genoemd, de pier ±124, Wenduine ±63 en Heist ±75.
+- Volgende stap: elk bericht met een LLM per dag omzetten naar gestructureerde data (forecast BE + oordeel van de groep), daarna koppelen aan de historische boeidata van Meetnet.
+- De ruwe export bevat telefoonnummers en namen: **nooit in een publieke repo zetten.**
+
 Let op: de berichten blijven privé-input. Niet doorpubliceren in de app (betaalde content).
 
 ---
